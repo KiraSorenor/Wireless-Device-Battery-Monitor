@@ -938,3 +938,10 @@ Want to be on this list? [Request a device](../../issues), test a new version, s
 ## License
 
 GPL-3.0-or-later, the same as the original project. See [LICENSE](LICENSE). The PawnIO modules in [assets/pawnio](assets/pawnio) are namazso's, LGPL-2.1-or-later.
+
+
+## ⭐ Star History
+[![Star History Chart](https://api.star-history.com/svg?repos=KiraSorenor/Wireless-Device-Battery-Monitor&type=Date)](https://star-history.com/#KiraSorenor/Wireless-Device-Battery-Monitor&Date)
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
