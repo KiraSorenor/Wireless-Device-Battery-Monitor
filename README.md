@@ -945,3 +945,11 @@ GPL-3.0-or-later, the same as the original project. See [LICENSE](LICENSE). The 
 ## 📄 License
 ![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 [MIT](https://opensource.org/licenses/MIT)
+
+
+## Contributing
+All contributions are welcome.
+Please search open issues before creating a new one.
+Keep pull requests small and focused.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
