@@ -953,3 +953,40 @@ Please search open issues before creating a new one.
 Keep pull requests small and focused.
 ## License
 [![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+
+## Retry Strategies
+
+When a call fails, how should you retry?
+
+### 1. Exponential Backoff (most common)
+```
+attempt 1: 1s wait
+attempt 2: 2s wait
+attempt 3: 4s wait
+attempt 4: 8s wait
+```
+
+### 2. With Jitter
+Add randomness to prevent thundering herd:
+```
+wait = base * 2^attempt + random(0, 1000ms)
+```
+
+### 3. Fibonacci Backoff
+1s, 1s, 2s, 3s, 5s, 8s... gentler than exponential.
+
+### Which for Wireless-Device-Battery-Monitor?
+```java
+Retry.builder()
+    .maxAttempts(3)
+    .waitDuration(Duration.ofMillis(500))
+    .backoff(Backoff.exponential(2.0))
+    .jitter(0.5)
+    .retryOn(IOException.class)
+    .abortOn(NotFoundException.class)  // never retry 404
+    .build();
+```
+
+### Golden Rule
+**Never retry `POST` without idempotency.** You'll create duplicates.
